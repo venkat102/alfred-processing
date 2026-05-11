@@ -64,7 +64,7 @@ dev = [
 	# TD-L2: mypy type-check discipline. Baseline is `ignore_missing_imports`
 	# (CrewAI / LiteLLM / ollama stubs don't exist). Every file in
 	# alfred/ currently type-checks clean; CI gates against regression.
-	"mypy>=1.10,<2.0",
+	"mypy>=1.10,<3.0",
 	# Type stubs for libraries used by alfred.knowledge.fkb and similar.
 	"types-PyYAML>=6.0",
 ]
