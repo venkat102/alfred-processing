@@ -43,7 +43,7 @@ dependencies = [
 	# structured context (site_id, user, conversation_id) is bound per
 	# request/WS connection and emitted on every log line produced
 	# inside that context.
-	"structlog>=24.1,<26.0",
+	"structlog>=24.1,<27.0",
 ]
 
 [project.optional-dependencies]
